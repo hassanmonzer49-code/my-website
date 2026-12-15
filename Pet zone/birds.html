@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PET ZONE | Birds</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+
+    <!-- رأس الموقع -->
+
+    <header class="topbar">
+
+        <a href="index.html" class="brand">
+
+            <span class="brand-mark">🐦</span>
+
+            <span>
+                <strong>PET ZONE</strong>
+                <small>Birds World</small>
+            </span>
+
+        </a>
+
+
+        <nav class="main-nav">
+
+            <a href="index.html">الرئيسية</a>
+
+            <a href="birds.html" class="active">الطيور</a>
+
+            <a href="favorites.html">المفضلة</a>
+
+            <a href="about.html">من نحن</a>
+
+            <a href="contact.html">التواصل</a>
+
+        </nav>
+
+        <div class="top-actions">
+
+            <button id="languageToggle">EN</button>
+
+        </div>
+
+    </header>
+
+
+    <!-- عنوان الصفحة -->
+
+    <section class="page-heading">
+
+        <p class="eyebrow">اكتشف عالم الجمال</p>
+
+        <h1>معرض الطيور</h1>
+
+        <p>
+            مجموعة مختارة من أجمل الطيور حول العالم.
+        </p>
+
+    </section>
+
+
+    <!-- البحث -->
+
+    <div class="search-box">
+
+        <input
+            type="search"
+            id="birdSearch"
+            placeholder="ابحث عن اسم الطائر..."
+        >
+
+    </div>
+
+
+    <!-- التصنيفات -->
+
+    <div class="category-list">
+
+        <button class="category-btn active"
+                data-category="all">
+
+            جميع الطيور
+
+        </button>
+
+        <button class="category-btn"
+                data-category="parrot">
+
+            الببغاوات
+
+        </button>
+
+        <button class="category-btn"
+                data-category="small">
+
+            الطيور الصغيرة
+
+        </button>
+
+    </div>
+
+
+    <!-- عرض الطيور -->
+
+    <section class="birds-grid" id="birdsContainer">
+
+    </section>
+
+
+    <footer class="site-footer">
+
+        <span>© 2026 PET ZONE</span>
+
+        <span>Birds World</span>
+
+    </footer>
+
+
+    <script src="assets/js/data.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+    <script src="assets/js/birds.js"></script>
+
+</body>
+
+</html>

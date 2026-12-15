@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PET ZONE | Favorites</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <a href="index.html" class="brand">
+            <strong>PET ZONE</strong>
+        </a>
+
+        <nav class="main-nav">
+
+            <a href="index.html">الرئيسية</a>
+
+            <a href="birds.html">الطيور</a>
+
+            <a href="favorites.html">المفضلة</a>
+
+        </nav>
+
+    </header>
+
+
+    <section class="page-heading">
+
+        <h1>طيوري المفضلة</h1>
+
+        <p>الطيور التي اخترتها للاحتفاظ بها.</p>
+
+    </section>
+
+
+    <section class="birds-grid" id="favoritesContainer">
+
+    </section>
+
+
+    <script src="assets/js/data.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+    <script>
+
+        const container =
+            document.getElementById("favoritesContainer");
+
+        const favoriteIds = getFavorites();
+
+        const favoriteBirds = birds.filter(
+            bird => favoriteIds.includes(bird.id)
+        );
+
+        if (favoriteBirds.length === 0) {
+
+            container.innerHTML =
+                '<p class="empty-message">لم تضف أي طائر إلى المفضلة بعد.</p>';
+
+        } else {
+
+            favoriteBirds.forEach(bird => {
+
+                container.innerHTML += `
+
+                    <article class="bird-card">
+
+                        <img src="${bird.image}"
+                             alt="${bird.nameAr}">
+
+                        <div class="bird-info">
+
+                            <h3>${bird.nameAr}</h3>
+
+                            <p>${bird.countryAr}</p>
+
+                            <p class="bird-price">
+                                ${bird.price} ${bird.currency}
+                            </p>
+
+                            <a
+                                href="bird-details.html?id=${bird.id}"
+                                class="button button-primary">
+
+                                التفاصيل
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                `;
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>

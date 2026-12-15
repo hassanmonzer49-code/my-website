@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | PET ZONE</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <a href="index.html" class="brand">
+            <strong>PET ZONE</strong>
+        </a>
+
+        <nav class="main-nav">
+
+            <a href="index.html">الرئيسية</a>
+
+            <a href="birds.html">الطيور</a>
+
+            <a href="about.html">من نحن</a>
+
+            <a href="contact.html">التواصل</a>
+
+        </nav>
+
+    </header>
+
+
+    <section class="page-heading">
+
+        <p class="eyebrow">GET IN TOUCH</p>
+
+        <h1>تواصل معنا</h1>
+
+        <p>
+            يسعدنا استقبال استفساراتك وملاحظاتك.
+        </p>
+
+    </section>
+
+
+    <form class="contact-form" id="contactForm">
+
+        <label>الاسم</label>
+
+        <input
+            type="text"
+            id="contactName"
+            placeholder="أدخل اسمك"
+            required
+        >
+
+
+        <label>البريد الإلكتروني</label>
+
+        <input
+            type="email"
+            id="contactEmail"
+            placeholder="name@example.com"
+            required
+        >
+
+
+        <label>رسالتك</label>
+
+        <textarea
+            id="contactMessage"
+            placeholder="اكتب رسالتك هنا..."
+            required
+        ></textarea>
+
+
+        <button
+            type="submit"
+            class="button button-primary full-width">
+
+            إرسال الرسالة
+
+        </button>
+
+        <p id="contactStatus"></p>
+
+    </form>
+
+
+    <script>
+
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            document.getElementById("contactStatus")
+            .textContent =
+                "تم استلام رسالتك تجريبياً.";
+
+            this.reset();
+
+        });
+
+    </script>
+
+</body>
+
+</html>

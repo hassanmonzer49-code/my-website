@@ -1,0 +1,1081 @@
+/* =================================
+   PET ZONE
+   الإعدادات العامة للموقع
+================================= */
+
+:root {
+
+    /* الخلفية */
+    --bg: #101b32;
+
+    --bg-deep: #0b1428;
+
+    /* البطاقات الزجاجية */
+    --surface: rgba(255,255,255,.11);
+
+    --surface-light: rgba(255,255,255,.17);
+
+    /* ألوان النصوص */
+    --text: #f8f6f2;
+
+    --muted: #c7c9d5;
+
+    /* ألوان الهوية */
+    --blue: #75b9dc;
+
+    --purple: #a78bca;
+
+    --green: #a8c9b1;
+
+    --gold: #d8c29a;
+
+    /* الحدود */
+    --line: rgba(255,255,255,.23);
+
+    /* الظلال */
+    --shadow: 0 24px 70px rgba(0,0,0,.28);
+
+}
+
+
+/* =================================
+   إعدادات الصفحة
+================================= */
+
+* {
+
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    color: var(--text);
+
+    font-family: "Cairo", sans-serif;
+
+    background:
+
+    radial-gradient(
+        ellipse at 10% 20%,
+        rgba(93,137,177,.28),
+        transparent 34%
+    ),
+
+    radial-gradient(
+        ellipse at 90% 80%,
+        rgba(133,104,164,.22),
+        transparent 35%
+    ),
+
+    linear-gradient(
+        135deg,
+        var(--bg-deep),
+        var(--bg)
+    );
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+/* =================================
+   القائمة العلوية
+================================= */
+
+.topbar {
+
+    width: 94%;
+
+    margin: 22px auto;
+
+    padding: 15px 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border: 1px solid var(--line);
+
+    border-radius: 22px;
+
+    background: rgba(13,25,48,.42);
+
+    backdrop-filter: blur(22px);
+
+}
+
+
+/* الشعار */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.brand-mark {
+
+    font-size: 28px;
+
+    color: var(--gold);
+
+}
+
+
+.brand strong {
+
+    display: block;
+
+    font-size: 23px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.brand small {
+
+    color: var(--muted);
+
+}
+
+
+/* روابط التنقل */
+
+.main-nav {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+
+.main-nav a {
+
+    color: var(--muted);
+
+    transition: .3s;
+
+}
+
+
+.main-nav a:hover {
+
+    color: var(--gold);
+
+}
+
+
+/* =================================
+   القسم الرئيسي
+================================= */
+
+.login-layout {
+
+    width: 90%;
+
+    min-height: 650px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1.1fr .9fr;
+
+    align-items: center;
+
+    gap: 70px;
+
+}
+
+
+/* النص التعريفي */
+
+.hero-copy h1 {
+
+    font-size: 80px;
+
+    margin: 15px 0;
+
+    letter-spacing: 3px;
+
+}
+
+
+.hero-copy h1 em {
+
+    color: var(--gold);
+
+    font-style: normal;
+
+}
+
+
+.hero-copy h2 {
+
+    font-size: 32px;
+
+}
+
+
+.hero-description {
+
+    color: var(--muted);
+
+    line-height: 2;
+
+    margin: 20px 0;
+
+}
+
+
+/* =================================
+   الأزرار
+================================= */
+
+.button {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 12px 25px;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    border: 1px solid transparent;
+
+}
+
+
+.button:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+.button-primary {
+
+    background: linear-gradient(
+        110deg,
+        var(--gold),
+        var(--green)
+    );
+
+    color: #172039;
+
+    font-weight: bold;
+
+}
+
+
+.button-outline {
+
+    border-color: var(--gold);
+
+    color: var(--text);
+
+}
+
+
+.button-soft {
+
+    background: var(--surface);
+
+    border-color: var(--line);
+
+}
+
+
+.full-width {
+
+    width: 100%;
+
+}
+
+
+/* =================================
+   بطاقة تسجيل الدخول
+================================= */
+
+.auth-card {
+
+    padding: 40px;
+
+    border-radius: 30px;
+
+    border: 1px solid var(--line);
+
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.19),
+        rgba(255,255,255,.065)
+    );
+
+    backdrop-filter: blur(26px);
+
+    box-shadow: var(--shadow);
+
+}
+
+
+.auth-card h2 {
+
+    text-align: center;
+
+    margin-bottom: 10px;
+
+}
+
+
+.auth-card label {
+
+    display: block;
+
+    margin: 18px 0 8px;
+
+}
+
+
+.auth-card input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    border: 1px solid var(--line);
+
+    background: rgba(8,17,35,.27);
+
+    color: white;
+
+    outline: none;
+
+    margin-bottom: 12px;
+
+}
+
+
+.auth-card input:focus {
+
+    border-color: var(--blue);
+
+}
+
+
+.auth-card button {
+
+    margin-top: 15px;
+
+}
+
+
+/* =================================
+   التذييل
+================================= */
+
+.site-footer {
+
+    width: 90%;
+
+    margin: 30px auto;
+
+    padding: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: var(--muted);
+
+    border-top: 1px solid var(--line);
+
+}
+
+
+/* =================================
+   توافق الهاتف
+================================= */
+
+@media(max-width: 768px) {
+
+    .topbar {
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+
+    }
+
+    .main-nav {
+
+        width: 100%;
+
+        justify-content: space-around;
+
+        gap: 10px;
+
+    }
+
+    .login-layout {
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 30px;
+
+        width: 92%;
+
+    }
+
+    .hero-copy {
+
+        text-align: center;
+
+        padding: 25px 0;
+
+    }
+
+    .hero-copy h1 {
+
+        font-size: 55px;
+
+    }
+
+    .auth-card {
+
+        width: 100%;
+
+        padding: 25px;
+
+    }
+
+    .site-footer {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 10px;
+
+    }
+
+}
+/* =========================================
+   PET ZONE - MAIN STYLE
+   الهوية البصرية الرئيسية
+========================================= */
+
+:root {
+    --background: #101a30;
+    --background-light: #192743;
+
+    --card: rgba(255,255,255,.09);
+    --card-light: rgba(255,255,255,.15);
+
+    --blue: #80b8d5;
+    --purple: #a58bc9;
+    --green: #a7c8b1;
+    --gold: #d8c29a;
+
+    --text: #f7f6f3;
+    --muted: #bdc5d2;
+
+    --border: rgba(255,255,255,.16);
+
+    --shadow: 0 20px 60px rgba(0,0,0,.25);
+}
+
+
+/* الإعدادات العامة */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Cairo', sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+
+/* الخلفيات الزجاجية */
+
+.ambient {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: .22;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.ambient-one {
+    background: var(--blue);
+    top: 10%;
+    right: -100px;
+}
+
+.ambient-two {
+    background: var(--purple);
+    bottom: 0;
+    left: -100px;
+}
+
+
+/* رأس الموقع */
+
+.topbar {
+    width: 94%;
+    margin: 22px auto;
+    padding: 15px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255,255,255,.06);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    backdrop-filter: blur(20px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-mark {
+    color: var(--gold);
+    font-size: 30px;
+}
+
+.brand strong {
+    display: block;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.brand small {
+    color: var(--muted);
+}
+
+.main-nav {
+    display: flex;
+    gap: 25px;
+}
+
+.main-nav a {
+    color: var(--muted);
+    transition: .3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--gold);
+}
+
+.top-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.top-actions button {
+    border: 1px solid var(--border);
+    color: var(--text);
+    background: var(--card);
+    padding: 9px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+
+/* الأزرار */
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+}
+
+.button-primary {
+    background: linear-gradient(
+        110deg,
+        var(--gold),
+        var(--green)
+    );
+    color: #172039;
+    font-weight: bold;
+}
+
+.button-outline {
+    border-color: var(--gold);
+    color: var(--text);
+}
+
+.button-soft {
+    background: var(--card);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.full-width {
+    width: 100%;
+}
+
+
+/* صفحة تسجيل الدخول */
+
+.login-layout {
+    width: 90%;
+    min-height: 650px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-copy h1 {
+    font-size: 80px;
+    margin: 15px 0;
+    letter-spacing: 3px;
+}
+
+.hero-copy h1 em {
+    color: var(--gold);
+    font-style: normal;
+}
+
+.hero-copy h2 {
+    font-size: 30px;
+}
+
+.hero-description {
+    color: var(--muted);
+    line-height: 2;
+    margin: 20px 0;
+}
+
+.eyebrow {
+    color: var(--green);
+    letter-spacing: 1px;
+}
+
+.muted {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* بطاقة تسجيل الدخول */
+
+.auth-card {
+    padding: 40px;
+    border-radius: 30px;
+    border: 1px solid var(--border);
+
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.17),
+        rgba(255,255,255,.045)
+    );
+
+    backdrop-filter: blur(25px);
+    box-shadow: var(--shadow);
+}
+
+.auth-card h2 {
+    text-align: center;
+    margin: 12px 0;
+}
+
+.auth-emblem {
+    text-align: center;
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.auth-card label {
+    display: block;
+    margin: 18px 0 8px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: rgba(8,17,35,.5);
+    color: white;
+    outline: none;
+}
+
+.auth-card input:focus {
+    border-color: var(--blue);
+}
+
+.auth-card button {
+    margin-top: 20px;
+}
+
+.divider {
+    text-align: center;
+    margin: 20px 0;
+    color: var(--muted);
+}
+
+.guest-button {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: var(--green);
+}
+
+
+/* العناوين الداخلية */
+
+.page-heading {
+    text-align: center;
+    padding: 65px 20px 35px;
+}
+
+.page-heading h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    color: var(--muted);
+}
+
+
+/* شريط البحث */
+
+.search-box {
+    max-width: 650px;
+    margin: 20px auto 40px;
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: white;
+    outline: none;
+}
+
+
+/* تصنيفات الطيور */
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px;
+}
+
+.category-btn {
+    padding: 10px 22px;
+    border-radius: 25px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    cursor: pointer;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background: var(--green);
+    color: #172039;
+}
+
+
+/* شبكة الطيور */
+
+.birds-grid {
+    width: 92%;
+    margin: 30px auto 70px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* بطاقة الطائر */
+
+.bird-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    overflow: hidden;
+    transition: .35s;
+    backdrop-filter: blur(15px);
+}
+
+.bird-card:hover {
+    transform: translateY(-8px);
+    background: var(--card-light);
+}
+
+.bird-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.bird-info {
+    padding: 20px;
+}
+
+.bird-info h3 {
+    margin-bottom: 10px;
+}
+
+.bird-info p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+.bird-price {
+    color: var(--gold);
+    font-size: 19px;
+    margin: 15px 0;
+}
+
+.bird-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.favorite-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 9px 13px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+
+/* صفحة التفاصيل */
+
+.details-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.details-container img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.details-info {
+    padding: 25px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+}
+
+.details-info p {
+    margin: 15px 0;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+
+/* النماذج */
+
+.contact-form {
+    max-width: 650px;
+    margin: 30px auto 70px;
+    padding: 30px;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    background: rgba(0,0,0,.15);
+    border: 1px solid var(--border);
+    color: white;
+    border-radius: 12px;
+    outline: none;
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+
+/* التذييل */
+
+.site-footer {
+    width: 90%;
+    margin: 50px auto 20px;
+    padding: 22px 0;
+    border-top: 1px solid var(--border);
+
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+}
+
+
+/* عدم وجود نتائج */
+
+.empty-message {
+    text-align: center;
+    padding: 50px;
+    color: var(--muted);
+}
+
+
+/* توافق الهواتف */
+
+@media(max-width: 900px) {
+
+    .login-layout {
+        gap: 30px;
+    }
+
+    .birds-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 650px) {
+
+    .topbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .login-layout {
+        display: flex;
+        flex-direction: column;
+        width: 92%;
+        gap: 30px;
+    }
+
+    .hero-copy {
+        text-align: center;
+        padding: 35px 0;
+    }
+
+    .hero-copy h1 {
+        font-size: 55px;
+    }
+
+    .auth-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .birds-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-container {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+}
